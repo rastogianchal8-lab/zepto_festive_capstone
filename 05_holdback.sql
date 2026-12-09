@@ -1,4 +1,4 @@
--- Result: all four category gaps are within about 3 percent.
+-- Result: average category gaps range from -3.37 percent to 2.12 percent.
 
 -- Hold-back check: baseline from clean weeks 73 to 84 versus actual weeks 85 to 88
 WITH baseline AS (
